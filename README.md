@@ -13,6 +13,5 @@ This project involves building a machine learning model for predicting maintenan
 3. Run the model: `predictive maintenance_model.py`
 
 ## Results
-The model achieved an accuracy of 85% in predicting machine failures.
-
+The best model, Gradient Boosting, reached 88% accuracy on a small test set of 43 cases (simulated sensor data).
 
